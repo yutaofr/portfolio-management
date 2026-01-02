@@ -68,7 +68,7 @@ export default function Dashboard() {
                     <YAxis axisLine={false} tickLine={false} tick={{fill: '#6b7280', fontSize: 12}} tickFormatter={(val) => `€${val}`} />
                     <Tooltip 
                         contentStyle={{backgroundColor: '#fff', borderRadius: '8px', border: '1px solid #e5e7eb'}} 
-                        formatter={(val: number) => [`€${val}`, 'Value']} 
+                        formatter={(val: number | undefined) => [val !== undefined ? `€${val}` : '', 'Value']} 
                     />
                     <Area type="monotone" dataKey="value" stroke="#4f46e5" strokeWidth={2} fillOpacity={1} fill="url(#colorValue)" />
                 </AreaChart>

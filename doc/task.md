@@ -27,3 +27,8 @@
   - [x] Mobile PWA Setup <!-- id: 24 -->
   - [x] E2E Testing <!-- id: 25 -->
   - [x] Documentation <!-- id: 26 -->
+- [x] Phase 7: Advanced PDF Import Workflow <!-- id: 27 -->
+  - [x] Pattern Library (Repository & API) <!-- id: 28 -->
+  - [x] Review Screen (Interactive Form) <!-- id: 29 -->
+  - [x] Idempotency (External ID checks) <!-- id: 30 -->
+  - [x] Technical Documentation <!-- id: 31 -->

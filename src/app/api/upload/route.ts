@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+
 import { PdfService } from '@/lib/importer/pdf-service';
 import { LlmClient } from '@/lib/importer/llm-client';
 
@@ -12,19 +13,23 @@ export async function POST(req: NextRequest) {
     }
 
     const buffer = Buffer.from(await file.arrayBuffer());
-    const text = await PdfService.extractText(buffer);
     
-    // For Prototype: Directly ask LLM to parse (skip DSL lookup for now to demonstrate LLM capability)
-    // In Prod: 1. Check existing DSL Rules -> 2. If match, use DSL -> 3. Else LLM
+    console.log("Upload API: File received", file.name, file.size, file.type);
     
-    const analysis = await LlmClient.identifyFields(text);
+    // Convert PDF to Image for Vision Model
+    console.log("Upload API: Rendering PDF to Image...");
+    const imageBase64 = await PdfService.renderPageToImage(buffer);
+    
+    console.log("Upload API: Calling LlmClient.extractDataWithVision...");
+    const analysis = await LlmClient.extractDataWithVision(imageBase64, 'image/png');
+    console.log("Upload API: Analysis complete", analysis ? "Success" : "Empty");
     
     return NextResponse.json({
-      text_snippet: text.substring(0, 500),
-      llm_analysis: analysis || "LLM Unavailable or Failed"
+      llm_analysis: analysis
     });
 
   } catch (error: any) {
+    console.error("Upload API Error:", error);
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
 }

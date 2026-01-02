@@ -30,9 +30,9 @@
 - [ ] **Market Data Engine**
   - [ ] **Price Backfill**: Logic to fetch _full history_ from Yahoo Finance (not just latest).
   - [ ] **Currency Conversion**: Handle non-EUR assets if required (Scope says EUR base, but architecture supports others).
-- [ ] **PDF Import Workflow**
-  - [ ] **Pattern Library**: Save approved LLM patterns as DSL rules for future reuse.
-  - [ ] **Review Screen**: Intermediate UI to correct LLM data before saving to DB.
-  - [ ] **Idempotency**: Prevent duplicate imports via External ID check.
+- [x] **PDF Import Workflow**
+  - [x] **Pattern Library**: Save approved LLM patterns as DSL rules for future reuse.
+  - [x] **Review Screen**: Intermediate UI to correct LLM data before saving to DB.
+  - [x] **Idempotency**: Prevent duplicate imports via External ID check.
 - [ ] **Auth/Security** (Optional)
   - [ ] Simple PIN/Password protection.
