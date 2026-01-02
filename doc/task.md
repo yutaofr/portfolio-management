@@ -1,0 +1,29 @@
+# Implementation Tasks
+
+- [x] Phase 1: Infrastructure & Foundation <!-- id: 0 -->
+  - [x] Project Initialization (Next.js, TS, Tailwind) <!-- id: 1 -->
+  - [x] Docker Setup (Dockerfile, docker-compose) <!-- id: 2 -->
+  - [x] Utilities Setup (Logger, Zod, etc.) <!-- id: 3 -->
+- [x] Phase 2: Core Data Layer <!-- id: 4 -->
+  - [x] Domain Objects & Types <!-- id: 5 -->
+  - [x] Storage Adapter (JSON) <!-- id: 6 -->
+  - [x] Repositories (Transaction, MarketData) <!-- id: 7 -->
+  - [x] Seeding Script <!-- id: 8 -->
+- [x] Phase 3: Financial Engine <!-- id: 9 -->
+  - [x] Math Utilities <!-- id: 10 -->
+  - [x] Calculator Service (NAV, Snapshots) <!-- id: 11 -->
+  - [x] Unit Testing <!-- id: 12 -->
+- [x] Phase 4: Import Automation System <!-- id: 13 -->
+  - [x] File Upload API <!-- id: 14 -->
+  - [x] Text Extraction (pdf-parse) <!-- id: 15 -->
+  - [x] DSL Engine <!-- id: 16 -->
+  - [x] LLM Connector (LM Studio) <!-- id: 17 -->
+- [x] Phase 5: UI & Dashboard Implementation <!-- id: 18 -->
+  - [x] Layout & AppShell <!-- id: 19 -->
+  - [x] Dashboard Components (KPI, Charts) <!-- id: 20 -->
+  - [x] Transaction List DataGrid <!-- id: 21 -->
+  - [x] Import Wizard UI <!-- id: 22 -->
+- [x] Phase 6: Polish & Deployment <!-- id: 23 -->
+  - [x] Mobile PWA Setup <!-- id: 24 -->
+  - [x] E2E Testing <!-- id: 25 -->
+  - [x] Documentation <!-- id: 26 -->
